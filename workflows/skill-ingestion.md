@@ -28,8 +28,9 @@ Usare quando aggiungi una nuova skill alla wiki.
 8. Aggiungi skill complementari solo se esistono o se il collegamento e evidente.
 9. Aggiorna `skills/README.md`.
 10. Aggiorna i bundle pertinenti.
-11. Aggiorna `meta/changelog.md`.
-12. Fai commit Git.
+11. Sposta la cartella sorgente da `inbox/<slug>/` a `inbox/esaminate/<slug>/`.
+12. Aggiorna `meta/changelog.md`.
+13. Fai commit Git.
 
 ## Controllo Qualita
 
@@ -47,5 +48,6 @@ Usare quando aggiungi una nuova skill alla wiki.
 - scheda in `skills/`;
 - index aggiornato;
 - bundle eventualmente aggiornati;
-- changelog aggiornato.
+- changelog aggiornato;
+- cartella sorgente archiviata in `inbox/esaminate/`.
 

@@ -1,5 +1,4 @@
-﻿.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+.obsidian/
 .trash/
 .DS_Store
 Thumbs.db
@@ -7,4 +6,6 @@ Thumbs.db
 # Inbox is a temporary landing area; curated imports live in raw-skills/ and skills/.
 inbox/*
 !inbox/README.md
-
+!inbox/esaminate/
+inbox/esaminate/*
+!inbox/esaminate/README.md

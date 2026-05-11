@@ -32,7 +32,8 @@ Ordine:
    - fonte.
 8. Aggiorna `skills/README.md`.
 9. Aggiorna eventuali bundle in `bundles/`.
-10. Aggiorna `meta/changelog.md`.
+10. Sposta la cartella sorgente da `inbox/<slug>/` a `inbox/esaminate/<slug>/`.
+11. Aggiorna `meta/changelog.md`.
 
 Non inventare capacita non presenti nel file raw.
 Se un campo non e chiaro, scrivi `not specified`.

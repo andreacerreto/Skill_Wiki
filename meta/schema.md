@@ -68,6 +68,7 @@ updated: "YYYY-MM-DD"
 ## Cartelle
 
 - `inbox/`: skill non ancora lavorate.
+- `inbox/esaminate/`: archivio locale delle cartelle skill gia importate; non e usato per il planning.
 - `raw-skills/`: file originali.
 - `skills/`: schede curate.
 - `bundles/`: combinazioni per tipi di progetto.

@@ -14,15 +14,16 @@ Mantenere la vault semplice, cercabile e utile per scegliere skill durante la pr
 
 ## Routine Settimanale
 
-1. Svuota o riduci `inbox/`.
-2. Controlla skill con `status: draft`.
-3. Controlla skill con `status: needs-review`.
-4. Aggiorna `skills/README.md` se mancano righe.
-5. Cerca duplicati evidenti.
-6. Aggiorna bundle se sono state aggiunte skill nuove.
-7. Aggiorna `meta/open-questions.md`.
-8. Aggiorna `meta/changelog.md`.
-9. Fai commit Git.
+1. Svuota o riduci `inbox/`, lasciando nella cartella padre solo skill non ancora importate.
+2. Verifica che le skill gia importate siano state spostate in `inbox/esaminate/`.
+3. Controlla skill con `status: draft`.
+4. Controlla skill con `status: needs-review`.
+5. Aggiorna `skills/README.md` se mancano righe.
+6. Cerca duplicati evidenti.
+7. Aggiorna bundle se sono state aggiunte skill nuove.
+8. Aggiorna `meta/open-questions.md`.
+9. Aggiorna `meta/changelog.md`.
+10. Fai commit Git.
 
 ## Routine Mensile
 

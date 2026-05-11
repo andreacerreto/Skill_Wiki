@@ -49,7 +49,8 @@ Restituire:
 - Mantenere frontmatter YAML valido.
 - Aggiornare `updated` quando si modifica una nota.
 - Aggiornare `skills/README.md` quando si aggiunge, archivia o rinomina una skill.
-- Aggiornare `meta/changelog.md` per cambi rilevanti.
+
+- Dopo un import riuscito, spostare la cartella sorgente da inbox/<slug>/ a inbox/esaminate/<slug>/.
 - Non eliminare raw skill senza conferma.
 
 ## Quando Chiedere Conferma
