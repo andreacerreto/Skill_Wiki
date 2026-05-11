@@ -27,3 +27,10 @@ updated: "2026-05-11"
 - Registrata la policy: dopo un import riuscito, le cartelle sorgente vengono spostate da inbox/ a inbox/esaminate/.
 - Aggiunto inbox/esaminate/README.md come promemoria operativo tracciato.
 - Aggiornati workflow, prompt e schema della vault per rendere il passaggio automatico nei prossimi import.
+## 2026-05-11 - Import skill operative da inbox
+
+- Importate 14 cartelle skill operative da inbox/ a raw-skills/.
+- Create 14 schede sintetiche in skills/: brainstorming, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills.
+- Rigenerato skills/README.md con le nuove righe e i tag di discovery.
+- Spostate le cartelle sorgente importate in inbox/esaminate/.
+- Bundle non modificati: le nuove skill sono scopribili tramite tag planning, workflow, testing, git e agent-orchestration.
