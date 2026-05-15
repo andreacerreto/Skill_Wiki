@@ -47,4 +47,3 @@ Mantenere la vault semplice, cercabile e utile per scegliere skill durante la pr
 - skill index aggiornato;
 - bundle piu utili;
 - changelog aggiornato.
-

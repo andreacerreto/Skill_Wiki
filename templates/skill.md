@@ -4,7 +4,7 @@ status: draft
 name: ""
 slug: ""
 source_url: ""
-raw_file: "raw-skills/<file>.md"
+raw_file: "raw-skills/<slug>/<slug>.md"
 tags: []
 domains: []
 project_types: []
@@ -55,6 +55,5 @@ Sintesi breve della capacita principale.
 
 ## Fonte
 
-- File raw: `raw-skills/<file>.md`
+- File raw: `raw-skills/<slug>/<slug>.md`
 - URL:
-

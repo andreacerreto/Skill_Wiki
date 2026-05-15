@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "playwright-interactive"
 slug: "playwright-interactive"
 source_url: "not specified"
-raw_file: "raw-skills/playwright-interactive/SKILL.md"
-tags: ["frontend", "testing"]
+raw_file: "raw-skills/playwright-interactive/playwright-interactive.md"
+tags: [frontend, testing]
 domains: ["frontend", "testing"]
 project_types: ["web-app"]
 technologies: ["Playwright"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # playwright-interactive
@@ -60,5 +60,10 @@ Persistent browser and Electron interaction through `js_repl` for fast iterative
 
 ## Fonte
 
-- File raw: raw-skills/playwright-interactive/SKILL.md
+- File raw: raw-skills/playwright-interactive/playwright-interactive.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/frontend-web]]
+- Skill correlate: [[playwright]], [[webapp-testing]], [[aspnet-core]], [[security-ownership-map]], [[security-threat-model]]

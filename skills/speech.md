@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "speech"
 slug: "speech"
 source_url: "not specified"
-raw_file: "raw-skills/speech/SKILL.md"
-tags: ["backend", "agent", "openai", "data", "audio"]
+raw_file: "raw-skills/speech/speech.md"
+tags: [agent, audio, backend, data, design, frontend, openai]
 domains: ["backend", "agent", "openai", "data", "audio"]
 project_types: ["web-app", "data-dashboard", "automation-agent"]
 technologies: ["OpenAI"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # speech
@@ -62,5 +62,10 @@ Use when the user asks for text-to-speech narration or voiceover, accessibility 
 
 ## Fonte
 
-- File raw: raw-skills/speech/SKILL.md
+- File raw: raw-skills/speech/speech.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/frontend-web]], [[indexes/backend-api-devtools]], [[indexes/data-analytics-finance]], [[indexes/design-media]]
+- Skill correlate: [[helium-mcp]], [[figma-generate-library]], [[mcp-builder]], [[chatgpt-apps]], [[cli-creator]]

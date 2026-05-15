@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "figma-generate-design"
 slug: "figma-generate-design"
 source_url: "not specified"
-raw_file: "raw-skills/figma-generate-design/SKILL.md"
-tags: ["frontend", "agent", "figma"]
+raw_file: "raw-skills/figma-generate-design/figma-generate-design.md"
+tags: [agent, design, figma, frontend]
 domains: ["frontend", "agent", "figma"]
 project_types: ["web-app", "automation-agent"]
 technologies: ["Figma"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # figma-generate-design
@@ -61,5 +61,10 @@ Use this skill alongside figma-use when the task involves translating an applica
 
 ## Fonte
 
-- File raw: raw-skills/figma-generate-design/SKILL.md
+- File raw: raw-skills/figma-generate-design/figma-generate-design.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/frontend-web]], [[indexes/design-media]]
+- Skill correlate: [[figma-generate-library]], [[figma-use]], [[brainstorming]], [[mcp-builder]], [[speech]]

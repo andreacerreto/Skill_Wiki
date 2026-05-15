@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "netlify-deploy"
 slug: "netlify-deploy"
 source_url: "not specified"
-raw_file: "raw-skills/netlify-deploy/SKILL.md"
-tags: ["deployment", "agent"]
+raw_file: "raw-skills/netlify-deploy/netlify-deploy.md"
+tags: [agent, deployment]
 domains: ["deployment", "agent"]
 project_types: ["deployment", "automation-agent"]
 technologies: ["Netlify"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # netlify-deploy
@@ -61,5 +61,10 @@ Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when t
 
 ## Fonte
 
-- File raw: raw-skills/netlify-deploy/SKILL.md
+- File raw: raw-skills/netlify-deploy/netlify-deploy.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/devops-deployment]]
+- Skill correlate: [[deploy-pipeline]], [[cli-creator]], [[codebase-migrate]], [[connect]], [[connect-apps]]

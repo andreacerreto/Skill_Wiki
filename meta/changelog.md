@@ -34,3 +34,47 @@ updated: "2026-05-11"
 - Rigenerato skills/README.md con le nuove righe e i tag di discovery.
 - Spostate le cartelle sorgente importate in inbox/esaminate/.
 - Bundle non modificati: le nuove skill sono scopribili tramite tag planning, workflow, testing, git e agent-orchestration.
+
+## 2026-05-11 - Manutenzione mirata wiki
+
+- Verificata coerenza tra schede skill, indice e raw skill.
+- Corretto un esempio di link Obsidian nell'indice per evitare un backlink verso una skill inesistente.
+- Registrata una domanda aperta sulla normalizzazione dei tag usati dai bundle.
+
+## 2026-05-11 - Ingestion nuove skill da inbox
+
+- Importate 38 nuove cartelle skill da inbox/ a raw-skills/.
+- Create 38 schede sintetiche in skills/ e rigenerato skills/README.md con 94 righe totali.
+- Archiviati 9 duplicati gia presenti nella wiki in inbox/esaminate/ con suffisso duplicate-20260511.
+- Archiviato template-skill come placeholder non operativo.
+- Lasciata in inbox/ la collezione annidata composio-skills per una ingestion dedicata.
+
+## 2026-05-12 - Connessioni e sotto indici tematici
+
+- Aggiunta la cartella indexes/ con 11 sotto indici per macroargomenti.
+- Aggiunta una sezione Connessioni alle 94 schede skill, con link a indici tematici e skill correlate.
+- Aggiornati README.md, meta/schema.md e skills/README.md per includere indexes/ nel workflow di discovery.
+- Portate a zero le schede skill senza wikilink interni.
+
+## 2026-05-12 - Rinomina raw skill e tag macro
+
+- Rinominati i 94 file raw attivi da SKILL.md a raw-skills/<slug>/<slug>.md.
+- Aggiornati i riferimenti raw_file e Fonte nelle schede skill curate.
+- Aggiunti tag macro alle schede skill in base agli indici tematici collegati.
+- Rinominati i 941 file SKILL.md rimasti in inbox/ usando il nome della cartella contenitore.
+- Aggiornati template, workflow e prompt di ingestion per il nuovo schema di naming raw.
+
+## 2026-05-12 - Ingestion composio-skills
+
+- Eliminata la cartella inbox/esaminate/ con skill gia importate o archiviate.
+- Importate 832 skill dalla collezione inbox/composio-skills/ in raw-skills/ e skills/.
+- Create schede curate con skill_kind composio-automation, tag macro e collegamenti agli indici tematici.
+- Rigenerati skills/README.md e indexes/ sui 926 record skill totali.
+- Verificati raw_file, conteggi e collegamenti interni dopo l'import.
+
+## 2026-05-15 - Collaborazione e skill LLM-neutral
+
+- Confermata la scelta di condividere anche `inbox/` e `raw-skills/` per collaborazione, provenance e manutenzione.
+- Aggiornato `.gitignore` per escludere segreti e artefatti locali senza nascondere inbox e raw skill.
+- Aggiunta la skill [[llm-neutral-skill-ingestion]] come controllo base del processo di ingestion.
+- Aggiornati workflow, prompt, README e indice skill per richiedere schede model-neutral utilizzabili da piu LLM.

@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "plugin-creator"
 slug: "plugin-creator"
 source_url: "not specified"
-raw_file: "raw-skills/plugin-creator/SKILL.md"
-tags: ["testing", "agent"]
+raw_file: "raw-skills/plugin-creator/plugin-creator.md"
+tags: [agent, deployment, testing]
 domains: ["testing", "agent"]
 project_types: ["automation-agent"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # plugin-creator
@@ -60,5 +60,10 @@ Create and scaffold plugin directories for Codex with a required `.codex-plugin/
 
 ## Fonte
 
-- File raw: raw-skills/plugin-creator/SKILL.md
+- File raw: raw-skills/plugin-creator/plugin-creator.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]]
+- Skill correlate: [[codebase-migrate]], [[pr-review-ci-fix]], [[cli-creator]], [[finishing-a-development-branch]], [[hatch-pet]]

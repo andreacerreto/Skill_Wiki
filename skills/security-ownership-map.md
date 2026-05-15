@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "security-ownership-map"
 slug: "security-ownership-map"
 source_url: "not specified"
-raw_file: "raw-skills/security-ownership-map/SKILL.md"
-tags: ["security", "testing"]
+raw_file: "raw-skills/security-ownership-map/security-ownership-map.md"
+tags: [deployment, frontend, security, testing]
 domains: ["security", "testing"]
 project_types: ["web-app"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # security-ownership-map
@@ -60,5 +60,10 @@ Analyze git repositories to build a security ownership topology (people-to-file)
 
 ## Fonte
 
-- File raw: raw-skills/security-ownership-map/SKILL.md
+- File raw: raw-skills/security-ownership-map/security-ownership-map.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/frontend-web]], [[indexes/cybersecurity]]
+- Skill correlate: [[security-threat-model]], [[aspnet-core]], [[cli-creator]], [[codebase-migrate]], [[finishing-a-development-branch]]

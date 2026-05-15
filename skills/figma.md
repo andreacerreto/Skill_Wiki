@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "figma"
 slug: "figma"
 source_url: "not specified"
-raw_file: "raw-skills/figma/SKILL.md"
-tags: ["frontend", "backend", "figma"]
+raw_file: "raw-skills/figma/figma.md"
+tags: [backend, design, figma, frontend]
 domains: ["frontend", "backend", "figma"]
 project_types: ["web-app"]
 technologies: ["Figma"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # figma
@@ -60,5 +60,10 @@ Use the Figma MCP server to fetch design context, screenshots, variables, and as
 
 ## Fonte
 
-- File raw: raw-skills/figma/SKILL.md
+- File raw: raw-skills/figma/figma.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/frontend-web]], [[indexes/backend-api-devtools]], [[indexes/design-media]]
+- Skill correlate: [[figma-create-design-system-rules]], [[figma-generate-library]], [[mcp-builder]], [[speech]], [[chatgpt-apps]]

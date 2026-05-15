@@ -4,15 +4,15 @@ status: active
 name: "executing-plans"
 slug: "executing-plans"
 source_url: "not specified"
-raw_file: "raw-skills/executing-plans/SKILL.md"
-tags: ["planning", "execution", "workflow", "agent"]
+raw_file: "raw-skills/executing-plans/executing-plans.md"
+tags: [agent, execution, planning, workflow]
 domains: ["implementation", "workflow"]
 project_types: ["general", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # executing-plans
@@ -68,5 +68,10 @@ Esegue un piano scritto in una sessione separata, caricando il contesto, avanzan
 
 ## Fonte
 
-- File raw: raw-skills/executing-plans/SKILL.md
+- File raw: raw-skills/executing-plans/executing-plans.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]]
+- Skill correlate: [[brainstorming]], [[codebase-migrate]], [[create-plan]], [[deploy-pipeline]], [[dispatching-parallel-agents]]

@@ -4,15 +4,15 @@ status: active
 name: "test-driven-development"
 slug: "test-driven-development"
 source_url: "not specified"
-raw_file: "raw-skills/test-driven-development/SKILL.md"
-tags: ["testing", "tdd", "implementation", "workflow"]
+raw_file: "raw-skills/test-driven-development/test-driven-development.md"
+tags: [agent, frontend, implementation, tdd, testing, workflow]
 domains: ["testing", "development-workflow"]
 project_types: ["general", "web-app", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # test-driven-development
@@ -69,5 +69,10 @@ Guida sviluppo di feature e bugfix con ciclo red-green-refactor, imponendo test 
 
 ## Fonte
 
-- File raw: raw-skills/test-driven-development/SKILL.md
+- File raw: raw-skills/test-driven-development/test-driven-development.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/testing-debugging-review]], [[indexes/frontend-web]]
+- Skill correlate: [[systematic-debugging]], [[verification-before-completion]], [[webapp-testing]], [[codebase-migrate]], [[finishing-a-development-branch]]

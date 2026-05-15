@@ -4,15 +4,15 @@ status: active
 name: "brainstorming"
 slug: "brainstorming"
 source_url: "not specified"
-raw_file: "raw-skills/brainstorming/SKILL.md"
-tags: ["planning", "design", "agent", "requirements"]
+raw_file: "raw-skills/brainstorming/brainstorming.md"
+tags: [agent, design, frontend, planning, requirements, workflow]
 domains: ["planning", "requirements", "design"]
 project_types: ["general", "web-app", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # brainstorming
@@ -70,5 +70,10 @@ Trasforma richieste creative o ambigue in un design operativo prima dell'impleme
 
 ## Fonte
 
-- File raw: raw-skills/brainstorming/SKILL.md
+- File raw: raw-skills/brainstorming/brainstorming.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/frontend-web]], [[indexes/design-media]]
+- Skill correlate: [[mcp-builder]], [[figma-generate-design]], [[figma-generate-library]], [[figma-use]], [[speech]]

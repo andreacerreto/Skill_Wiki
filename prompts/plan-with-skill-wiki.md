@@ -46,4 +46,3 @@ Dato il progetto dell'utente, produci:
 
 - Non inventare skill non presenti in `skills/`.
 - I bundle possono suggerire aree, ma le skill consigliate devono esistere nella wiki oppure essere marcate come gap.
-

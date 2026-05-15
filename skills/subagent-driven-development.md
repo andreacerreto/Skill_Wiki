@@ -4,15 +4,15 @@ status: active
 name: "subagent-driven-development"
 slug: "subagent-driven-development"
 source_url: "not specified"
-raw_file: "raw-skills/subagent-driven-development/SKILL.md"
-tags: ["agent", "agent-orchestration", "implementation", "planning"]
+raw_file: "raw-skills/subagent-driven-development/subagent-driven-development.md"
+tags: [agent, agent-orchestration, implementation, planning, workflow]
 domains: ["agent-orchestration", "implementation"]
 project_types: ["automation-agent", "general"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # subagent-driven-development
@@ -68,5 +68,10 @@ Coordina implementazioni con subagent su task indipendenti, includendo template 
 
 ## Fonte
 
-- File raw: raw-skills/subagent-driven-development/SKILL.md
+- File raw: raw-skills/subagent-driven-development/subagent-driven-development.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]]
+- Skill correlate: [[dispatching-parallel-agents]], [[brainstorming]], [[executing-plans]], [[codebase-migrate]], [[create-plan]]

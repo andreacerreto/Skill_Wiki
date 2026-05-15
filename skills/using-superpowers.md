@@ -4,15 +4,15 @@ status: active
 name: "using-superpowers"
 slug: "using-superpowers"
 source_url: "not specified"
-raw_file: "raw-skills/using-superpowers/SKILL.md"
-tags: ["agent", "skills", "workflow"]
+raw_file: "raw-skills/using-superpowers/using-superpowers.md"
+tags: [agent, skills, workflow]
 domains: ["skill-discovery", "agent-workflow"]
 project_types: ["automation-agent", "general"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # using-superpowers
@@ -67,5 +67,10 @@ Definisce una disciplina generale per trovare e usare skill all'inizio delle con
 
 ## Fonte
 
-- File raw: raw-skills/using-superpowers/SKILL.md
+- File raw: raw-skills/using-superpowers/using-superpowers.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]]
+- Skill correlate: [[codebase-migrate]], [[create-plan]], [[deploy-pipeline]], [[executing-plans]], [[file-organizer]]

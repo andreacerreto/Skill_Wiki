@@ -4,15 +4,15 @@ status: active
 name: "writing-skills"
 slug: "writing-skills"
 source_url: "not specified"
-raw_file: "raw-skills/writing-skills/SKILL.md"
-tags: ["skills", "documentation", "testing", "agent"]
+raw_file: "raw-skills/writing-skills/writing-skills.md"
+tags: [agent, documentation, skills, testing]
 domains: ["skill-authoring", "documentation"]
 project_types: ["document-generation", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # writing-skills
@@ -47,7 +47,7 @@ Guida creazione, modifica e verifica di skill, includendo principi di scrittura,
 
 ## Output Tipici
 
-- SKILL.md
+- file Markdown della skill
 - esempi
 - criteri di trigger
 - verifica della skill
@@ -69,5 +69,10 @@ Guida creazione, modifica e verifica di skill, includendo principi di scrittura,
 
 ## Fonte
 
-- File raw: raw-skills/writing-skills/SKILL.md
+- File raw: raw-skills/writing-skills/writing-skills.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/documentation-content]]
+- Skill correlate: [[cli-creator]], [[skill-creator]], [[support-ticket-triage]], [[agent-deep-links]], [[canvas-design]]

@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "cli-creator"
 slug: "cli-creator"
 source_url: "not specified"
-raw_file: "raw-skills/cli-creator/SKILL.md"
-tags: ["backend", "documentation", "agent"]
+raw_file: "raw-skills/cli-creator/cli-creator.md"
+tags: [agent, backend, deployment, documentation, frontend, testing]
 domains: ["backend", "documentation", "agent"]
 project_types: ["web-app", "document-generation", "automation-agent"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # cli-creator
@@ -62,5 +62,10 @@ Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl e
 
 ## Fonte
 
-- File raw: raw-skills/cli-creator/SKILL.md
+- File raw: raw-skills/cli-creator/cli-creator.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/frontend-web]], [[indexes/backend-api-devtools]], [[indexes/documentation-content]]
+- Skill correlate: [[chatgpt-apps]], [[figma-generate-library]], [[codebase-migrate]], [[connect]], [[connect-apps]]

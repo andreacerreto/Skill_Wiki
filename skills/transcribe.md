@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "transcribe"
 slug: "transcribe"
 source_url: "not specified"
-raw_file: "raw-skills/transcribe/SKILL.md"
-tags: ["data", "audio"]
+raw_file: "raw-skills/transcribe/transcribe.md"
+tags: [audio, data, deployment, design, testing]
 domains: ["data", "audio"]
 project_types: ["data-dashboard"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: low
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # transcribe
@@ -60,5 +60,10 @@ Transcribe audio files to text with optional diarization and known-speaker hints
 
 ## Fonte
 
-- File raw: raw-skills/transcribe/SKILL.md
+- File raw: raw-skills/transcribe/transcribe.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/data-analytics-finance]], [[indexes/design-media]]
+- Skill correlate: [[pr-review-ci-fix]], [[imagegen]], [[speech]], [[pdf]], [[playwright]]

@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "gh-address-comments"
 slug: "gh-address-comments"
 source_url: "not specified"
-raw_file: "raw-skills/gh-address-comments/SKILL.md"
-tags: ["agent", "github"]
+raw_file: "raw-skills/gh-address-comments/gh-address-comments.md"
+tags: [agent, deployment, github, integrations]
 domains: ["agent", "github"]
 project_types: ["automation-agent"]
 technologies: ["GitHub"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # gh-address-comments
@@ -60,5 +60,10 @@ Help address review/issue comments on the open GitHub PR for the current branch 
 
 ## Fonte
 
-- File raw: raw-skills/gh-address-comments/SKILL.md
+- File raw: raw-skills/gh-address-comments/gh-address-comments.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/devops-deployment]], [[indexes/integrations-tools]]
+- Skill correlate: [[codebase-migrate]], [[connect]], [[connect-apps]], [[issue-triage]], [[pr-review-ci-fix]]

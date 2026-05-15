@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "skill-creator"
 slug: "skill-creator"
 source_url: "not specified"
-raw_file: "raw-skills/skill-creator/SKILL.md"
-tags: ["documentation", "agent"]
+raw_file: "raw-skills/skill-creator/skill-creator.md"
+tags: [agent, deployment, documentation, testing]
 domains: ["documentation", "agent"]
 project_types: ["document-generation", "automation-agent"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # skill-creator
@@ -61,5 +61,10 @@ Guide for creating effective skills. This skill should be used when users want t
 
 ## Fonte
 
-- File raw: raw-skills/skill-creator/SKILL.md
+- File raw: raw-skills/skill-creator/skill-creator.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/documentation-content]]
+- Skill correlate: [[cli-creator]], [[connect]], [[connect-apps]], [[support-ticket-triage]], [[writing-skills]]

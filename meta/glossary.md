@@ -27,4 +27,3 @@ Combinazione consigliata di aree o skill per un tipo di progetto ricorrente.
 ## Gap
 
 Skill utile che non e ancora presente nella wiki.
-

@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "notion-spec-to-implementation"
 slug: "notion-spec-to-implementation"
 source_url: "not specified"
-raw_file: "raw-skills/notion-spec-to-implementation/SKILL.md"
-tags: ["documentation", "notion"]
+raw_file: "raw-skills/notion-spec-to-implementation/notion-spec-to-implementation.md"
+tags: [documentation, integrations, notion]
 domains: ["documentation", "notion"]
 project_types: ["document-generation"]
 technologies: ["Notion"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # notion-spec-to-implementation
@@ -60,5 +60,10 @@ Turn Notion specs into implementation plans, tasks, and progress tracking; use w
 
 ## Fonte
 
-- File raw: raw-skills/notion-spec-to-implementation/SKILL.md
+- File raw: raw-skills/notion-spec-to-implementation/notion-spec-to-implementation.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/documentation-content]], [[indexes/integrations-tools]]
+- Skill correlate: [[notion-knowledge-capture]], [[notion-meeting-intelligence]], [[notion-research-documentation]], [[connect]], [[connect-apps]]

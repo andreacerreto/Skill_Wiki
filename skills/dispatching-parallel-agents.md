@@ -4,15 +4,15 @@ status: active
 name: "dispatching-parallel-agents"
 slug: "dispatching-parallel-agents"
 source_url: "not specified"
-raw_file: "raw-skills/dispatching-parallel-agents/SKILL.md"
-tags: ["agent", "agent-orchestration", "parallelism", "planning"]
+raw_file: "raw-skills/dispatching-parallel-agents/dispatching-parallel-agents.md"
+tags: [agent, agent-orchestration, parallelism, planning, workflow]
 domains: ["agent-orchestration", "workflow"]
 project_types: ["automation-agent", "general"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # dispatching-parallel-agents
@@ -67,5 +67,10 @@ Guida la suddivisione di due o piu attivita indipendenti in incarichi paralleli 
 
 ## Fonte
 
-- File raw: raw-skills/dispatching-parallel-agents/SKILL.md
+- File raw: raw-skills/dispatching-parallel-agents/dispatching-parallel-agents.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]]
+- Skill correlate: [[subagent-driven-development]], [[brainstorming]], [[executing-plans]], [[codebase-migrate]], [[create-plan]]

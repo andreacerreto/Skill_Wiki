@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "winui-app"
 slug: "winui-app"
 source_url: "not specified"
-raw_file: "raw-skills/winui-app/SKILL.md"
-tags: ["frontend", "deployment", "windows"]
+raw_file: "raw-skills/winui-app/winui-app.md"
+tags: [deployment, frontend, windows]
 domains: ["frontend", "deployment", "windows"]
 project_types: ["web-app", "deployment"]
 technologies: ["WinUI"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # winui-app
@@ -61,5 +61,10 @@ Bootstrap, develop, and design modern WinUI 3 desktop applications with C# and t
 
 ## Fonte
 
-- File raw: raw-skills/winui-app/SKILL.md
+- File raw: raw-skills/winui-app/winui-app.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/devops-deployment]], [[indexes/frontend-web]]
+- Skill correlate: [[aspnet-core]], [[security-threat-model]], [[cli-creator]], [[security-ownership-map]], [[chatgpt-apps]]

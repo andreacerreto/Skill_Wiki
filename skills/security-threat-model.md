@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "security-threat-model"
 slug: "security-threat-model"
 source_url: "not specified"
-raw_file: "raw-skills/security-threat-model/SKILL.md"
-tags: ["frontend", "security"]
+raw_file: "raw-skills/security-threat-model/security-threat-model.md"
+tags: [deployment, frontend, security, testing]
 domains: ["frontend", "security"]
 project_types: ["web-app"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # security-threat-model
@@ -60,5 +60,10 @@ Repository-grounded threat modeling that enumerates trust boundaries, assets, at
 
 ## Fonte
 
-- File raw: raw-skills/security-threat-model/SKILL.md
+- File raw: raw-skills/security-threat-model/security-threat-model.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/frontend-web]], [[indexes/cybersecurity]]
+- Skill correlate: [[security-ownership-map]], [[aspnet-core]], [[cli-creator]], [[playwright]], [[playwright-interactive]]

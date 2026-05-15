@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "playwright"
 slug: "playwright"
 source_url: "not specified"
-raw_file: "raw-skills/playwright/SKILL.md"
-tags: ["frontend", "testing", "agent", "data"]
+raw_file: "raw-skills/playwright/playwright.md"
+tags: [agent, data, frontend, testing]
 domains: ["frontend", "testing", "agent", "data"]
 project_types: ["web-app", "data-dashboard", "automation-agent"]
 technologies: ["Playwright"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # playwright
@@ -62,5 +62,10 @@ Use when the task requires automating a real browser from the terminal (navigati
 
 ## Fonte
 
-- File raw: raw-skills/playwright/SKILL.md
+- File raw: raw-skills/playwright/playwright.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/frontend-web]], [[indexes/data-analytics-finance]]
+- Skill correlate: [[webapp-testing]], [[pr-review-ci-fix]], [[helium-mcp]], [[sentry]], [[speech]]

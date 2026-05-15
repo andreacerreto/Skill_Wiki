@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "sentry"
 slug: "sentry"
 source_url: "not specified"
-raw_file: "raw-skills/sentry/SKILL.md"
-tags: ["agent", "data"]
+raw_file: "raw-skills/sentry/sentry.md"
+tags: [agent, data, integrations, testing]
 domains: ["agent", "data"]
 project_types: ["data-dashboard", "automation-agent"]
 technologies: ["Sentry"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # sentry
@@ -61,5 +61,10 @@ Use when the user asks to inspect Sentry issues or events, summarize recent prod
 
 ## Fonte
 
-- File raw: raw-skills/sentry/SKILL.md
+- File raw: raw-skills/sentry/sentry.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/data-analytics-finance]], [[indexes/integrations-tools]]
+- Skill correlate: [[pr-review-ci-fix]], [[datadog-logs]], [[helium-mcp]], [[meeting-notes-and-actions]], [[paperjsx]]

@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "skill-installer"
 slug: "skill-installer"
 source_url: "not specified"
-raw_file: "raw-skills/skill-installer/SKILL.md"
-tags: ["agent", "github"]
+raw_file: "raw-skills/skill-installer/skill-installer.md"
+tags: [agent, deployment, github, integrations]
 domains: ["agent", "github"]
 project_types: ["automation-agent"]
 technologies: ["GitHub"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # skill-installer
@@ -60,5 +60,10 @@ Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub rep
 
 ## Fonte
 
-- File raw: raw-skills/skill-installer/SKILL.md
+- File raw: raw-skills/skill-installer/skill-installer.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/devops-deployment]], [[indexes/integrations-tools]]
+- Skill correlate: [[codebase-migrate]], [[connect]], [[connect-apps]], [[gh-address-comments]], [[issue-triage]]

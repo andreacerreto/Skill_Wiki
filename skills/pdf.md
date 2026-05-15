@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "pdf"
 slug: "pdf"
 source_url: "not specified"
-raw_file: "raw-skills/pdf/SKILL.md"
-tags: ["testing", "documentation", "data"]
+raw_file: "raw-skills/pdf/pdf.md"
+tags: [data, documentation, testing]
 domains: ["testing", "documentation", "data"]
 project_types: ["data-dashboard", "document-generation"]
 technologies: ["Python", "PDF"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # pdf
@@ -62,5 +62,10 @@ Use when tasks involve reading, creating, or reviewing PDF files where rendering
 
 ## Fonte
 
-- File raw: raw-skills/pdf/SKILL.md
+- File raw: raw-skills/pdf/pdf.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/data-analytics-finance]], [[indexes/documentation-content]]
+- Skill correlate: [[lead-research-assistant]], [[meeting-notes-and-actions]], [[paperjsx]], [[playwright]], [[pr-review-ci-fix]]

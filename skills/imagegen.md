@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "imagegen"
 slug: "imagegen"
 source_url: "not specified"
-raw_file: "raw-skills/imagegen/SKILL.md"
-tags: ["agent"]
+raw_file: "raw-skills/imagegen/imagegen.md"
+tags: [agent, deployment, design, testing]
 domains: ["agent"]
 project_types: ["automation-agent"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # imagegen
@@ -60,5 +60,10 @@ Generate or edit raster images when the task benefits from AI-created bitmap vis
 
 ## Fonte
 
-- File raw: raw-skills/imagegen/SKILL.md
+- File raw: raw-skills/imagegen/imagegen.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/design-media]]
+- Skill correlate: [[cli-creator]], [[codebase-migrate]], [[hatch-pet]], [[issue-triage]], [[migrate-to-codex]]

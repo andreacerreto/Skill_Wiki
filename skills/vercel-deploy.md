@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "vercel-deploy"
 slug: "vercel-deploy"
 source_url: "not specified"
-raw_file: "raw-skills/vercel-deploy/SKILL.md"
-tags: ["deployment"]
+raw_file: "raw-skills/vercel-deploy/vercel-deploy.md"
+tags: [deployment]
 domains: ["deployment"]
 project_types: ["deployment"]
 technologies: ["Vercel"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # vercel-deploy
@@ -60,5 +60,10 @@ Deploy applications and websites to Vercel. Use when the user requests deploymen
 
 ## Fonte
 
-- File raw: raw-skills/vercel-deploy/SKILL.md
+- File raw: raw-skills/vercel-deploy/vercel-deploy.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/devops-deployment]]
+- Skill correlate: [[aspnet-core]], [[cloudflare-deploy]], [[deploy-pipeline]], [[finishing-a-development-branch]], [[netlify-deploy]]

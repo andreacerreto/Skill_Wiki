@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "gh-fix-ci"
 slug: "gh-fix-ci"
 source_url: "not specified"
-raw_file: "raw-skills/gh-fix-ci/SKILL.md"
-tags: ["testing", "github"]
+raw_file: "raw-skills/gh-fix-ci/gh-fix-ci.md"
+tags: [deployment, github, integrations, testing]
 domains: ["testing", "github"]
 project_types: ["general"]
 technologies: ["GitHub"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # gh-fix-ci
@@ -60,5 +60,10 @@ Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub
 
 ## Fonte
 
-- File raw: raw-skills/gh-fix-ci/SKILL.md
+- File raw: raw-skills/gh-fix-ci/gh-fix-ci.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/integrations-tools]]
+- Skill correlate: [[codebase-migrate]], [[pr-review-ci-fix]], [[issue-triage]], [[sentry-triage]], [[agent-deep-links]]

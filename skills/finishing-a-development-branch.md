@@ -4,15 +4,15 @@ status: active
 name: "finishing-a-development-branch"
 slug: "finishing-a-development-branch"
 source_url: "not specified"
-raw_file: "raw-skills/finishing-a-development-branch/SKILL.md"
-tags: ["git", "workflow", "testing", "deployment"]
+raw_file: "raw-skills/finishing-a-development-branch/finishing-a-development-branch.md"
+tags: [agent, deployment, git, testing, workflow]
 domains: ["git", "development-workflow"]
 project_types: ["general", "deployment"]
 technologies: ["Git"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # finishing-a-development-branch
@@ -68,5 +68,10 @@ Guida la chiusura di una branch di sviluppo dopo implementazione e test, sceglie
 
 ## Fonte
 
-- File raw: raw-skills/finishing-a-development-branch/SKILL.md
+- File raw: raw-skills/finishing-a-development-branch/finishing-a-development-branch.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]]
+- Skill correlate: [[codebase-migrate]], [[issue-triage]], [[sentry-triage]], [[deploy-pipeline]], [[receiving-code-review]]

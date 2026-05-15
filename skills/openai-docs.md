@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "openai-docs"
 slug: "openai-docs"
 source_url: "not specified"
-raw_file: "raw-skills/openai-docs/SKILL.md"
-tags: ["documentation", "openai"]
+raw_file: "raw-skills/openai-docs/openai-docs.md"
+tags: [documentation, frontend, openai]
 domains: ["documentation", "openai"]
 project_types: ["web-app", "document-generation"]
 technologies: ["OpenAI"]
 skill_kind: "agent-skill"
 risk: low
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # openai-docs
@@ -61,5 +61,10 @@ Use when the user asks how to build with OpenAI products or APIs and needs up-to
 
 ## Fonte
 
-- File raw: raw-skills/openai-docs/SKILL.md
+- File raw: raw-skills/openai-docs/openai-docs.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/frontend-web]], [[indexes/documentation-content]]
+- Skill correlate: [[chatgpt-apps]], [[cli-creator]], [[figma-generate-library]], [[canvas-design]], [[changelog-generator]]

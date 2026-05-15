@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "chatgpt-apps"
 slug: "chatgpt-apps"
 source_url: "not specified"
-raw_file: "raw-skills/chatgpt-apps/SKILL.md"
-tags: ["frontend", "backend", "documentation", "agent", "openai"]
+raw_file: "raw-skills/chatgpt-apps/chatgpt-apps.md"
+tags: [agent, backend, documentation, frontend, openai]
 domains: ["frontend", "backend", "documentation", "agent", "openai"]
 project_types: ["web-app", "document-generation", "automation-agent"]
 technologies: ["OpenAI"]
 skill_kind: "agent-skill"
 risk: low
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # chatgpt-apps
@@ -62,5 +62,10 @@ Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications that c
 
 ## Fonte
 
-- File raw: raw-skills/chatgpt-apps/SKILL.md
+- File raw: raw-skills/chatgpt-apps/chatgpt-apps.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/frontend-web]], [[indexes/backend-api-devtools]], [[indexes/documentation-content]]
+- Skill correlate: [[figma-generate-library]], [[cli-creator]], [[speech]], [[connect]], [[connect-apps]]

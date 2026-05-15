@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "linear"
 slug: "linear"
 source_url: "not specified"
-raw_file: "raw-skills/linear/SKILL.md"
-tags: ["skill"]
+raw_file: "raw-skills/linear/linear.md"
+tags: [integrations, skill]
 domains: ["skill"]
 project_types: ["general"]
 technologies: ["Linear"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # linear
@@ -60,5 +60,10 @@ Manage issues, projects & team workflows in Linear. Use when the user wants to r
 
 ## Fonte
 
-- File raw: raw-skills/linear/SKILL.md
+- File raw: raw-skills/linear/linear.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/integrations-tools]]
+- Skill correlate: [[agent-deep-links]], [[codebase-migrate]], [[connect]], [[connect-apps]], [[datadog-logs]]

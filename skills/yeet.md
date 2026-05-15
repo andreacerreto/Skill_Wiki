@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "yeet"
 slug: "yeet"
 source_url: "not specified"
-raw_file: "raw-skills/yeet/SKILL.md"
-tags: ["agent", "github"]
+raw_file: "raw-skills/yeet/yeet.md"
+tags: [agent, deployment, github, integrations]
 domains: ["agent", "github"]
 project_types: ["automation-agent"]
 technologies: ["GitHub"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # yeet
@@ -60,5 +60,10 @@ Use only when the user explicitly asks to stage, commit, push, and open a GitHub
 
 ## Fonte
 
-- File raw: raw-skills/yeet/SKILL.md
+- File raw: raw-skills/yeet/yeet.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/devops-deployment]], [[indexes/integrations-tools]]
+- Skill correlate: [[codebase-migrate]], [[connect]], [[connect-apps]], [[gh-address-comments]], [[issue-triage]]

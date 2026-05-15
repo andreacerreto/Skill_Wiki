@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "jupyter-notebook"
 slug: "jupyter-notebook"
 source_url: "not specified"
-raw_file: "raw-skills/jupyter-notebook/SKILL.md"
-tags: ["data"]
+raw_file: "raw-skills/jupyter-notebook/jupyter-notebook.md"
+tags: [data]
 domains: ["data"]
 project_types: ["data-dashboard"]
 technologies: ["Python"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # jupyter-notebook
@@ -60,5 +60,10 @@ Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`)
 
 ## Fonte
 
-- File raw: raw-skills/jupyter-notebook/SKILL.md
+- File raw: raw-skills/jupyter-notebook/jupyter-notebook.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/data-analytics-finance]]
+- Skill correlate: [[competitive-ads-extractor]], [[datadog-logs]], [[helium-mcp]], [[invoice-organizer]], [[lead-research-assistant]]

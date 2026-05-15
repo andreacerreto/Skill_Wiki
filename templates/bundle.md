@@ -37,4 +37,3 @@ Descrizione del tipo di progetto.
 - motivazione sintetica;
 - ordine di utilizzo;
 - rischi o skill mancanti.
-

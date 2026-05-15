@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "screenshot"
 slug: "screenshot"
 source_url: "not specified"
-raw_file: "raw-skills/screenshot/SKILL.md"
-tags: ["testing"]
+raw_file: "raw-skills/screenshot/screenshot.md"
+tags: [deployment, testing]
 domains: ["testing"]
 project_types: ["general"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: low
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # screenshot
@@ -60,5 +60,10 @@ Use when the user explicitly asks for a desktop or system screenshot (full scree
 
 ## Fonte
 
-- File raw: raw-skills/screenshot/SKILL.md
+- File raw: raw-skills/screenshot/screenshot.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/devops-deployment]]
+- Skill correlate: [[aspnet-core]], [[codebase-migrate]], [[finishing-a-development-branch]], [[gh-fix-ci]], [[plugin-creator]]

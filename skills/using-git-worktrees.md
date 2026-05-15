@@ -4,15 +4,15 @@ status: active
 name: "using-git-worktrees"
 slug: "using-git-worktrees"
 source_url: "not specified"
-raw_file: "raw-skills/using-git-worktrees/SKILL.md"
-tags: ["git", "workflow", "isolation"]
+raw_file: "raw-skills/using-git-worktrees/using-git-worktrees.md"
+tags: [agent, git, isolation, workflow]
 domains: ["git", "development-workflow"]
 project_types: ["general"]
 technologies: ["Git"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # using-git-worktrees
@@ -66,5 +66,10 @@ Stabilisce un workspace isolato per feature work tramite strumenti nativi o fall
 
 ## Fonte
 
-- File raw: raw-skills/using-git-worktrees/SKILL.md
+- File raw: raw-skills/using-git-worktrees/using-git-worktrees.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]]
+- Skill correlate: [[finishing-a-development-branch]], [[codebase-migrate]], [[create-plan]], [[deploy-pipeline]], [[executing-plans]]

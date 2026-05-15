@@ -4,15 +4,15 @@ status: active
 name: "requesting-code-review"
 slug: "requesting-code-review"
 source_url: "not specified"
-raw_file: "raw-skills/requesting-code-review/SKILL.md"
-tags: ["code-review", "testing", "workflow", "agent"]
+raw_file: "raw-skills/requesting-code-review/requesting-code-review.md"
+tags: [agent, code-review, testing, workflow]
 domains: ["code-review", "development-workflow"]
 project_types: ["general", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # requesting-code-review
@@ -67,5 +67,10 @@ Definisce quando e come richiedere una code review al termine di task importanti
 
 ## Fonte
 
-- File raw: raw-skills/requesting-code-review/SKILL.md
+- File raw: raw-skills/requesting-code-review/requesting-code-review.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/testing-debugging-review]]
+- Skill correlate: [[codebase-migrate]], [[issue-triage]], [[receiving-code-review]], [[sentry-triage]], [[support-ticket-triage]]

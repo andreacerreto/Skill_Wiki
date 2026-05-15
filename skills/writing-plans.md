@@ -4,15 +4,15 @@ status: active
 name: "writing-plans"
 slug: "writing-plans"
 source_url: "not specified"
-raw_file: "raw-skills/writing-plans/SKILL.md"
-tags: ["planning", "documentation", "workflow"]
+raw_file: "raw-skills/writing-plans/writing-plans.md"
+tags: [agent, documentation, planning, workflow]
 domains: ["planning", "implementation"]
 project_types: ["general", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # writing-plans
@@ -68,5 +68,10 @@ Trasforma specifiche o requisiti multi-step in piani di implementazione con task
 
 ## Fonte
 
-- File raw: raw-skills/writing-plans/SKILL.md
+- File raw: raw-skills/writing-plans/writing-plans.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/documentation-content]]
+- Skill correlate: [[support-ticket-triage]], [[executing-plans]], [[brainstorming]], [[canvas-design]], [[changelog-generator]]

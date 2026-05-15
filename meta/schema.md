@@ -5,6 +5,7 @@ Questo file definisce le convenzioni minime della vault.
 ## Tipi Di Nota
 
 - `skill`: scheda sintetica di una Agent Skill.
+- `index`: sotto indice tematico che collega skill per macroargomento.
 - `skill-bundle`: combinazione consigliata di skill per un tipo di progetto.
 - `prompt`: prompt riusabile.
 - `workflow`: procedura operativa.
@@ -33,7 +34,7 @@ status: draft
 name: ""
 slug: ""
 source_url: ""
-raw_file: "raw-skills/<file>.md"
+raw_file: "raw-skills/<slug>/<slug>.md"
 tags: []
 domains: []
 project_types: []
@@ -58,6 +59,18 @@ updated: "YYYY-MM-DD"
 ---
 ```
 
+## Frontmatter Index
+
+```yaml
+---
+type: index
+status: active
+tags: []
+created: "YYYY-MM-DD"
+updated: "YYYY-MM-DD"
+---
+```
+
 ## Naming
 
 - Usare minuscole e trattini: `excel-processing.md`.
@@ -71,6 +84,7 @@ updated: "YYYY-MM-DD"
 - `inbox/esaminate/`: archivio locale delle cartelle skill gia importate; non e usato per il planning.
 - `raw-skills/`: file originali.
 - `skills/`: schede curate.
+- `indexes/`: sotto indici tematici.
 - `bundles/`: combinazioni per tipi di progetto.
 - `prompts/`: prompt riusabili.
 - `workflows/`: procedure.
@@ -79,6 +93,5 @@ updated: "YYYY-MM-DD"
 
 ## Regola Di Planning
 
-Il Planning Agent consulta prima `bundles/` e `skills/`.
+Il Planning Agent consulta prima `indexes/`, `bundles/` e `skills/`.
 Legge `raw-skills/` solo dopo aver selezionato una skill o se serve verificare una capacita specifica.
-

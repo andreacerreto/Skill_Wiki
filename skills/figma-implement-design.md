@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "figma-implement-design"
 slug: "figma-implement-design"
 source_url: "not specified"
-raw_file: "raw-skills/figma-implement-design/SKILL.md"
-tags: ["frontend", "figma"]
+raw_file: "raw-skills/figma-implement-design/figma-implement-design.md"
+tags: [design, figma, frontend]
 domains: ["frontend", "figma"]
 project_types: ["web-app"]
 technologies: ["Figma"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # figma-implement-design
@@ -60,5 +60,10 @@ Translates Figma designs into production-ready application code with 1:1 visual 
 
 ## Fonte
 
-- File raw: raw-skills/figma-implement-design/SKILL.md
+- File raw: raw-skills/figma-implement-design/figma-implement-design.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/frontend-web]], [[indexes/design-media]]
+- Skill correlate: [[figma]], [[figma-code-connect-components]], [[figma-create-design-system-rules]], [[figma-create-new-file]], [[figma-generate-design]]

@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "hatch-pet"
 slug: "hatch-pet"
 source_url: "not specified"
-raw_file: "raw-skills/hatch-pet/SKILL.md"
-tags: ["agent"]
+raw_file: "raw-skills/hatch-pet/hatch-pet.md"
+tags: [agent, deployment, testing]
 domains: ["agent"]
 project_types: ["automation-agent"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # hatch-pet
@@ -60,5 +60,10 @@ Create, repair, validate, preview, and package Codex-compatible animated pets an
 
 ## Fonte
 
-- File raw: raw-skills/hatch-pet/SKILL.md
+- File raw: raw-skills/hatch-pet/hatch-pet.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]]
+- Skill correlate: [[cli-creator]], [[codebase-migrate]], [[imagegen]], [[issue-triage]], [[migrate-to-codex]]

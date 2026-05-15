@@ -1,25 +1,25 @@
-﻿---
+---
 type: skill
 status: active
 name: "figma-use"
 slug: "figma-use"
 source_url: "not specified"
-raw_file: "raw-skills/figma-use/SKILL.md"
-tags: ["agent", "figma"]
+raw_file: "raw-skills/figma-use/figma-use.md"
+tags: [agent, design, figma, frontend]
 domains: ["agent", "figma"]
 project_types: ["automation-agent"]
 technologies: ["Figma"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # figma-use
 
 ## Cosa Fa
 
-**MANDATORY prerequisite** â€” you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requires JavaScript execution in the Figma file context â€” e.g. create/edit/delete nodes, set up variables or tokens, build components and variants, modify auto-layout or fills, bind variables to properties, or inspect file structure programmatically.
+**MANDATORY prerequisite** Ã¢â‚¬â€ you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requires JavaScript execution in the Figma file context Ã¢â‚¬â€ e.g. create/edit/delete nodes, set up variables or tokens, build components and variants, modify auto-layout or fills, bind variables to properties, or inspect file structure programmatically.
 
 ## Quando Usarla
 
@@ -60,5 +60,10 @@ updated: "2026-05-11"
 
 ## Fonte
 
-- File raw: raw-skills/figma-use/SKILL.md
+- File raw: raw-skills/figma-use/figma-use.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/frontend-web]], [[indexes/design-media]]
+- Skill correlate: [[figma-generate-design]], [[figma-generate-library]], [[brainstorming]], [[mcp-builder]], [[speech]]

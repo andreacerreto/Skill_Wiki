@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "figma-create-design-system-rules"
 slug: "figma-create-design-system-rules"
 source_url: "not specified"
-raw_file: "raw-skills/figma-create-design-system-rules/SKILL.md"
-tags: ["frontend", "backend", "figma"]
+raw_file: "raw-skills/figma-create-design-system-rules/figma-create-design-system-rules.md"
+tags: [backend, design, figma, frontend]
 domains: ["frontend", "backend", "figma"]
 project_types: ["web-app"]
 technologies: ["Figma"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # figma-create-design-system-rules
@@ -60,5 +60,10 @@ Generates custom design system rules for the user's codebase. Use when user says
 
 ## Fonte
 
-- File raw: raw-skills/figma-create-design-system-rules/SKILL.md
+- File raw: raw-skills/figma-create-design-system-rules/figma-create-design-system-rules.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/frontend-web]], [[indexes/backend-api-devtools]], [[indexes/design-media]]
+- Skill correlate: [[figma]], [[figma-generate-library]], [[mcp-builder]], [[speech]], [[chatgpt-apps]]

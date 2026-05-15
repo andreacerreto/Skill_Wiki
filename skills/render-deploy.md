@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "render-deploy"
 slug: "render-deploy"
 source_url: "not specified"
-raw_file: "raw-skills/render-deploy/SKILL.md"
-tags: ["deployment", "render-deploy"]
+raw_file: "raw-skills/render-deploy/render-deploy.md"
+tags: [deployment, render-deploy]
 domains: ["deployment", "render-deploy"]
 project_types: ["deployment"]
 technologies: ["Render"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # render-deploy
@@ -60,5 +60,10 @@ Deploy applications to Render by analyzing codebases, generating render.yaml Blu
 
 ## Fonte
 
-- File raw: raw-skills/render-deploy/SKILL.md
+- File raw: raw-skills/render-deploy/render-deploy.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/devops-deployment]]
+- Skill correlate: [[aspnet-core]], [[cloudflare-deploy]], [[deploy-pipeline]], [[finishing-a-development-branch]], [[netlify-deploy]]

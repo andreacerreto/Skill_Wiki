@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "notion-knowledge-capture"
 slug: "notion-knowledge-capture"
 source_url: "not specified"
-raw_file: "raw-skills/notion-knowledge-capture/SKILL.md"
-tags: ["documentation", "notion"]
+raw_file: "raw-skills/notion-knowledge-capture/notion-knowledge-capture.md"
+tags: [documentation, integrations, notion]
 domains: ["documentation", "notion"]
 project_types: ["document-generation"]
 technologies: ["Notion"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # notion-knowledge-capture
@@ -60,5 +60,10 @@ Capture conversations and decisions into structured Notion pages; use when turni
 
 ## Fonte
 
-- File raw: raw-skills/notion-knowledge-capture/SKILL.md
+- File raw: raw-skills/notion-knowledge-capture/notion-knowledge-capture.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/documentation-content]], [[indexes/integrations-tools]]
+- Skill correlate: [[notion-meeting-intelligence]], [[notion-research-documentation]], [[notion-spec-to-implementation]], [[connect]], [[connect-apps]]

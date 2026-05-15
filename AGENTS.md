@@ -49,6 +49,8 @@ Restituire:
 - Mantenere frontmatter YAML valido.
 - Aggiornare `updated` quando si modifica una nota.
 - Aggiornare `skills/README.md` quando si aggiunge, archivia o rinomina una skill.
+- Durante ogni ingestion, applicare `skills/llm-neutral-skill-ingestion.md` prima di finalizzare la scheda curata.
+- Le schede in `skills/` devono essere model-neutral e utilizzabili da LLM diversi, salvo requisiti specifici indicati nel raw.
 
 - Dopo un import riuscito, spostare la cartella sorgente da inbox/<slug>/ a inbox/esaminate/<slug>/.
 - Non eliminare raw skill senza conferma.
@@ -62,4 +64,3 @@ Chiedi conferma prima di:
 - cambiare struttura cartelle;
 - trasformare molte skill in `archived`;
 - introdurre automazioni, script o plugin.
-

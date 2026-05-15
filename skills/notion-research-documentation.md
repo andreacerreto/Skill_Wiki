@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "notion-research-documentation"
 slug: "notion-research-documentation"
 source_url: "not specified"
-raw_file: "raw-skills/notion-research-documentation/SKILL.md"
-tags: ["documentation", "notion"]
+raw_file: "raw-skills/notion-research-documentation/notion-research-documentation.md"
+tags: [documentation, integrations, notion]
 domains: ["documentation", "notion"]
 project_types: ["document-generation"]
 technologies: ["Notion"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # notion-research-documentation
@@ -60,5 +60,10 @@ Research across Notion and synthesize into structured documentation; use when ga
 
 ## Fonte
 
-- File raw: raw-skills/notion-research-documentation/SKILL.md
+- File raw: raw-skills/notion-research-documentation/notion-research-documentation.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/documentation-content]], [[indexes/integrations-tools]]
+- Skill correlate: [[notion-knowledge-capture]], [[notion-meeting-intelligence]], [[notion-spec-to-implementation]], [[connect]], [[connect-apps]]

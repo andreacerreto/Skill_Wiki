@@ -3,9 +3,20 @@
 .DS_Store
 Thumbs.db
 
-# Inbox is a temporary landing area; curated imports live in raw-skills/ and skills/.
-inbox/*
-!inbox/README.md
-!inbox/esaminate/
-inbox/esaminate/*
-!inbox/esaminate/README.md
+# Collaborative wiki: inbox/ and raw-skills/ are intentionally shareable.
+# Do not commit local secrets or machine artifacts.
+.env
+.env.*
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*.zip
+*.tar
+*.tar.gz
+*.7z

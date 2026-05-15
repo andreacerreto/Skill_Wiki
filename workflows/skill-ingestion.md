@@ -3,7 +3,7 @@ type: workflow
 status: active
 tags: [workflow, ingestion, skill]
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-15"
 ---
 
 # Ingestione Skill
@@ -19,22 +19,25 @@ Usare quando aggiungi una nuova skill alla wiki.
 ## Passaggi
 
 1. Metti il file scaricato in `inbox/`.
-2. Cerca duplicati in `skills/`.
-3. Scegli uno slug minuscolo con trattini.
-4. Copia il file originale in `raw-skills/<slug>.md`.
-5. Crea `skills/<slug>.md` da `templates/skill.md`.
-6. Compila frontmatter e sezioni principali.
-7. Aggiungi tag e tipi di progetto.
-8. Aggiungi skill complementari solo se esistono o se il collegamento e evidente.
-9. Aggiorna `skills/README.md`.
-10. Aggiorna i bundle pertinenti.
-11. Sposta la cartella sorgente da `inbox/<slug>/` a `inbox/esaminate/<slug>/`.
-12. Aggiorna `meta/changelog.md`.
-13. Fai commit Git.
+2. Applica [[llm-neutral-skill-ingestion]] come controllo di base: la scheda curata deve descrivere capacita, input, output, rischi e requisiti in modo utilizzabile da LLM diversi.
+3. Cerca duplicati in `skills/`.
+4. Scegli uno slug minuscolo con trattini.
+5. Copia il file originale in `raw-skills/<slug>/<slug>.md`.
+6. Crea `skills/<slug>.md` da `templates/skill.md`.
+7. Compila frontmatter e sezioni principali senza inventare capacita assenti dal raw.
+8. Aggiungi tag e tipi di progetto.
+9. Aggiungi skill complementari solo se esistono o se il collegamento e evidente.
+10. Aggiorna `skills/README.md`.
+11. Aggiorna i bundle pertinenti.
+12. Sposta la cartella sorgente da `inbox/<slug>/` a `inbox/esaminate/<slug>/`.
+13. Aggiorna `meta/changelog.md`.
+14. Fai commit Git.
 
 ## Controllo Qualita
 
 - La skill ha uno scopo chiaro?
+- La scheda e model-neutral e utilizzabile da Claude, Codex, Kimi, DeepSeek, ChatGPT e altri LLM?
+- I tool specifici sono descritti come requisiti reali solo quando il raw lo richiede?
 - La scheda dice quando usarla?
 - La scheda dice quando non usarla?
 - Tags e tecnologie sono utili alla ricerca?
@@ -50,4 +53,3 @@ Usare quando aggiungi una nuova skill alla wiki.
 - bundle eventualmente aggiornati;
 - changelog aggiornato;
 - cartella sorgente archiviata in `inbox/esaminate/`.
-

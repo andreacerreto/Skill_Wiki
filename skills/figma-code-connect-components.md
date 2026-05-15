@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "figma-code-connect-components"
 slug: "figma-code-connect-components"
 source_url: "not specified"
-raw_file: "raw-skills/figma-code-connect-components/SKILL.md"
-tags: ["frontend", "figma"]
+raw_file: "raw-skills/figma-code-connect-components/figma-code-connect-components.md"
+tags: [design, figma, frontend]
 domains: ["frontend", "figma"]
 project_types: ["web-app"]
 technologies: ["Figma"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # figma-code-connect-components
@@ -60,5 +60,10 @@ Connects Figma design components to code components using Code Connect mapping t
 
 ## Fonte
 
-- File raw: raw-skills/figma-code-connect-components/SKILL.md
+- File raw: raw-skills/figma-code-connect-components/figma-code-connect-components.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/frontend-web]], [[indexes/design-media]]
+- Skill correlate: [[figma]], [[figma-create-design-system-rules]], [[figma-create-new-file]], [[figma-generate-design]], [[figma-generate-library]]

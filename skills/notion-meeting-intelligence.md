@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "notion-meeting-intelligence"
 slug: "notion-meeting-intelligence"
 source_url: "not specified"
-raw_file: "raw-skills/notion-meeting-intelligence/SKILL.md"
-tags: ["documentation", "agent", "notion"]
+raw_file: "raw-skills/notion-meeting-intelligence/notion-meeting-intelligence.md"
+tags: [agent, documentation, integrations, notion]
 domains: ["documentation", "agent", "notion"]
 project_types: ["document-generation", "automation-agent"]
 technologies: ["Notion"]
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # notion-meeting-intelligence
@@ -61,5 +61,10 @@ Prepare meeting materials with Notion context and Codex research; use when gathe
 
 ## Fonte
 
-- File raw: raw-skills/notion-meeting-intelligence/SKILL.md
+- File raw: raw-skills/notion-meeting-intelligence/notion-meeting-intelligence.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/documentation-content]], [[indexes/integrations-tools]]
+- Skill correlate: [[connect]], [[connect-apps]], [[developer-growth-analysis]], [[meeting-notes-and-actions]], [[paperjsx]]

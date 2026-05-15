@@ -4,15 +4,15 @@ status: active
 name: "systematic-debugging"
 slug: "systematic-debugging"
 source_url: "not specified"
-raw_file: "raw-skills/systematic-debugging/SKILL.md"
-tags: ["debugging", "testing", "workflow", "root-cause-analysis"]
+raw_file: "raw-skills/systematic-debugging/systematic-debugging.md"
+tags: [agent, debugging, frontend, root-cause-analysis, testing, workflow]
 domains: ["debugging", "testing"]
 project_types: ["general", "web-app", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # systematic-debugging
@@ -70,5 +70,10 @@ Imposta un processo disciplinato per bug, test failure o comportamenti inattesi:
 
 ## Fonte
 
-- File raw: raw-skills/systematic-debugging/SKILL.md
+- File raw: raw-skills/systematic-debugging/systematic-debugging.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/testing-debugging-review]], [[indexes/frontend-web]]
+- Skill correlate: [[test-driven-development]], [[verification-before-completion]], [[webapp-testing]], [[codebase-migrate]], [[finishing-a-development-branch]]

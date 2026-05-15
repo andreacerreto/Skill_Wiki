@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "cloudflare-deploy"
 slug: "cloudflare-deploy"
 source_url: "not specified"
-raw_file: "raw-skills/cloudflare-deploy/SKILL.md"
-tags: ["deployment"]
+raw_file: "raw-skills/cloudflare-deploy/cloudflare-deploy.md"
+tags: [deployment]
 domains: ["deployment"]
 project_types: ["deployment"]
 technologies: ["Cloudflare"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # cloudflare-deploy
@@ -60,5 +60,10 @@ Deploy applications and infrastructure to Cloudflare using Workers, Pages, and r
 
 ## Fonte
 
-- File raw: raw-skills/cloudflare-deploy/SKILL.md
+- File raw: raw-skills/cloudflare-deploy/cloudflare-deploy.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/devops-deployment]]
+- Skill correlate: [[aspnet-core]], [[deploy-pipeline]], [[finishing-a-development-branch]], [[netlify-deploy]], [[render-deploy]]

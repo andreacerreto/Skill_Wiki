@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "security-best-practices"
 slug: "security-best-practices"
 source_url: "not specified"
-raw_file: "raw-skills/security-best-practices/SKILL.md"
-tags: ["security"]
+raw_file: "raw-skills/security-best-practices/security-best-practices.md"
+tags: [frontend, security]
 domains: ["security"]
 project_types: ["web-app"]
 technologies: ["Python", "TypeScript"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # security-best-practices
@@ -61,5 +61,10 @@ Perform language and framework specific security best-practice reviews and sugge
 
 ## Fonte
 
-- File raw: raw-skills/security-best-practices/SKILL.md
+- File raw: raw-skills/security-best-practices/security-best-practices.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/frontend-web]], [[indexes/cybersecurity]]
+- Skill correlate: [[security-ownership-map]], [[security-threat-model]], [[aspnet-core]], [[brainstorming]], [[chatgpt-apps]]

@@ -4,15 +4,15 @@ status: active
 name: "verification-before-completion"
 slug: "verification-before-completion"
 source_url: "not specified"
-raw_file: "raw-skills/verification-before-completion/SKILL.md"
-tags: ["testing", "verification", "workflow"]
+raw_file: "raw-skills/verification-before-completion/verification-before-completion.md"
+tags: [agent, frontend, testing, verification, workflow]
 domains: ["quality-assurance", "development-workflow"]
 project_types: ["general", "web-app", "automation-agent"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # verification-before-completion
@@ -68,5 +68,10 @@ Impone evidenza prima delle dichiarazioni di completamento: eseguire verifiche, 
 
 ## Fonte
 
-- File raw: raw-skills/verification-before-completion/SKILL.md
+- File raw: raw-skills/verification-before-completion/verification-before-completion.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/testing-debugging-review]], [[indexes/frontend-web]]
+- Skill correlate: [[systematic-debugging]], [[test-driven-development]], [[webapp-testing]], [[codebase-migrate]], [[finishing-a-development-branch]]

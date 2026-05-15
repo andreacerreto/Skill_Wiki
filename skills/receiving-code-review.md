@@ -4,15 +4,15 @@ status: active
 name: "receiving-code-review"
 slug: "receiving-code-review"
 source_url: "not specified"
-raw_file: "raw-skills/receiving-code-review/SKILL.md"
-tags: ["code-review", "testing", "workflow"]
+raw_file: "raw-skills/receiving-code-review/receiving-code-review.md"
+tags: [agent, code-review, testing, workflow]
 domains: ["code-review", "development-workflow"]
 project_types: ["general"]
 technologies: []
 skill_kind: "agent-skill"
 risk: medium
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # receiving-code-review
@@ -66,5 +66,10 @@ Struttura la risposta a feedback di code review con verifica tecnica, chiariment
 
 ## Fonte
 
-- File raw: raw-skills/receiving-code-review/SKILL.md
+- File raw: raw-skills/receiving-code-review/receiving-code-review.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/planning-workflow]], [[indexes/testing-debugging-review]]
+- Skill correlate: [[codebase-migrate]], [[requesting-code-review]], [[finishing-a-development-branch]], [[issue-triage]], [[sentry-triage]]

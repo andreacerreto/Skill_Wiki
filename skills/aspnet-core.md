@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "aspnet-core"
 slug: "aspnet-core"
 source_url: "not specified"
-raw_file: "raw-skills/aspnet-core/SKILL.md"
-tags: ["backend", "deployment", "testing"]
+raw_file: "raw-skills/aspnet-core/aspnet-core.md"
+tags: [backend, deployment, frontend, testing]
 domains: ["backend", "deployment", "testing"]
 project_types: ["web-app", "deployment"]
 technologies: ["ASP.NET Core"]
 skill_kind: "agent-skill"
 risk: high
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # aspnet-core
@@ -61,5 +61,10 @@ Build, review, refactor, or architect ASP.NET Core web applications using curren
 
 ## Fonte
 
-- File raw: raw-skills/aspnet-core/SKILL.md
+- File raw: raw-skills/aspnet-core/aspnet-core.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/testing-debugging-review]], [[indexes/devops-deployment]], [[indexes/frontend-web]], [[indexes/backend-api-devtools]]
+- Skill correlate: [[cli-creator]], [[codebase-migrate]], [[pr-review-ci-fix]], [[security-ownership-map]], [[issue-triage]]

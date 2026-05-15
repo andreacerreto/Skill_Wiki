@@ -1,18 +1,18 @@
-﻿---
+---
 type: skill
 status: active
 name: "migrate-to-codex"
 slug: "migrate-to-codex"
 source_url: "not specified"
-raw_file: "raw-skills/migrate-to-codex/SKILL.md"
-tags: ["agent"]
+raw_file: "raw-skills/migrate-to-codex/migrate-to-codex.md"
+tags: [agent, deployment, testing]
 domains: ["agent"]
 project_types: ["automation-agent"]
 technologies: ["not specified"]
 skill_kind: "agent-skill"
 risk: low
 created: "2026-05-11"
-updated: "2026-05-11"
+updated: "2026-05-12"
 ---
 
 # migrate-to-codex
@@ -60,5 +60,10 @@ Migrate supported instruction files, skills, agents, and MCP config into Codex p
 
 ## Fonte
 
-- File raw: raw-skills/migrate-to-codex/SKILL.md
+- File raw: raw-skills/migrate-to-codex/migrate-to-codex.md
 - URL: not specified
+
+## Connessioni
+
+- Indici tematici: [[indexes/agent-automation]], [[indexes/testing-debugging-review]], [[indexes/devops-deployment]]
+- Skill correlate: [[cli-creator]], [[codebase-migrate]], [[hatch-pet]], [[imagegen]], [[issue-triage]]
